@@ -8,9 +8,9 @@ One museum wall card from the year 3026, explaining an ordinary 2026 household o
 
 ## The placard
 
-> Lint roller, adhesive cylinder, 2026: households kept one by the door and rolled it over dark clothing each morning, removing the hair of animals they had chosen to live with.
+> Lint roller, adhesive cylinder, 2026: households kept one by the door and rolled it over dark clothing each morning, removing the hair of animals chosen to live with them.
 
-One sentence, 175 characters.
+One sentence, 171 characters.
 
 ## Run it
 
